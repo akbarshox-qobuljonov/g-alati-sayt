@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  width: 1440px;
+  padding: 10px 20px;
+  margin: 0 auto;
+}
+
+.big-box {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+
+.box {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.ahrf {
+  color: black;
+  text-decoration-line: none;
+}
+
+.hh1 {
+  font-size: 70px;
+}
+
+.h1 {
+  color: rgb(181, 180, 180);
+}
+
+.ho1 {
+  width: 120px;
+  text-align: center;
+  padding: 15px 15px;
+  background: #e08cff;
+  border: none;
+  border-radius: 82px;
+  font-size: 20px;
+}
+
+.big-box2 {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 500px;
+}
+
+.sctn {
+  background: rgb(241, 241, 235);
+  border: 1px solid black;
+}
+
+.nv {
+  display: flex;
+}
+
+.box4 {
+  display: flex;
+  flex-wrap: wrap;
+  width: 330px;
+  gap: 10px;
+}
+
+.hoh {
+  font-size: 50px;
+}
+
+.ahreff {
+  color: #e08cff;
+}
+
+.ahref {
+  color: black;
+}
+
+.box6 {
+  width: 310px;
+  border: 1px solid black;
+  padding: 10px 10px;
+  border-radius: 15px;
+  margin-top: 50px;
+  background-color: white;
+}
+
+.spn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn {
+  width: 86px;
+  border: none;
+  border-radius: 100px;
+  padding: 10px 24px;
+  border: 1px solid #e08cff;
+  background-color: white;
+  color: #e08cff;
+}
+
+.big-box4 {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+}
+
+.back {
+  background: linear-gradient(to top, rgb(248, 230, 230), white);
+}
+
+.boxx1 {
+  background-image: url("../images/bg.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 100px 100px;
+  width: 470px;
+}
+
+.boxx2 {
+  background-image: url("../images/Rectangle 6.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 100px 100px;
+  width: 470px;
+}
+
+.boxx3 {
+  background-image: url("../images/Rectangle 5.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 100px 100px;
+  width: 470px;
+}
+
+.big-boox {
+  display: flex;
+  flex-wrap: nowrap;
+  margin-top: 50px;
+}/*# sourceMappingURL=main.css.map */
